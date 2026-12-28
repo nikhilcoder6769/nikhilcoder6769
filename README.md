@@ -18,7 +18,7 @@ Developer & freelancer building **local-first, zero-subscription software** for 
 - **PR [#450](https://github.com/inferphysics/lamport/pull/450)** — Reversed-order `vLLM 0.36.0` A/B on Tesla T4 (`Qwen3-0.6B-Base`, `c=8`): diagnosed wave-1 Triton `kernel_unified_attention` JIT spike
 - **PR [#451](https://github.com/inferphysics/lamport/pull/451)** — Disjoint `vLLM 0.36.0` calibration on Tesla T4 (`t4-fp16-1`, `50.35% → 12.62%` held-out + 6 raw `SmolLM3-3B` cross-model rows)
 - **PR [#447](https://github.com/inferphysics/lamport/pull/447)** — Ship `a100x8-nvlink.vllm.calib.yaml` (`LOMO 11.5%`, `LOSO 13.0%`, `NIM ITL 7.4%`)
-- **PR [#419](https://github.com/inferphysics/lamport/pull/419)** — `olmo2` architecture adapter (OLMo-2 1B/7B/13B/32B, exact checkpoint parity + H200 SGLang FA3 check)
-- **PR [#422](https://github.com/inferphysics/lamport/pull/422)** — AWS EC2 `trn2.48xlarge` (16× Trainium2) machine file (`86%` vendor-doc sourced)
+- **PR [#419](https://github.com/inferphysics/lamport/pull/419) (`MERGED` ✅)** — `olmo2` architecture adapter (OLMo-2 1B/7B/13B/32B, exact checkpoint parity + H200 SGLang FA3 check)
+- **PR [#422](https://github.com/inferphysics/lamport/pull/422) (`MERGED` ✅)** — AWS EC2 `trn2.48xlarge` (16× Trainium2) machine file (`86%` vendor-doc sourced)
 
 *(All PRs developed with AI assistance transparently disclosed under `@nikhilcoder6769`.)*
